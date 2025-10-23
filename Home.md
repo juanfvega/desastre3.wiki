@@ -1,1 +1,1 @@
-![pagina inicial](https://github.com/juanfvega/desastre3/dev/docs/images/init.png)
+![pagina inicial](https://github.com/juanfvega/desastre3/raw/dev/docs/images/init.png)
